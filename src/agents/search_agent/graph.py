@@ -56,6 +56,7 @@ class SearchAgent(BaseGraphAgent):
     _description = "基于 LangGraph 的搜索和执行 Agent"
     _description_key = "agents.search.description"
     _version = "1.0.0"
+    _sort_order = 1  # 排序权重，数值越小越靠前
     # Agent 选项配置（供前端渲染）
     _options = {
         "enable_thinking": {
